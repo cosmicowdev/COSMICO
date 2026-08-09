@@ -88,7 +88,7 @@ Tenho foco em **Back-end, APIs e Bancos de Dados**, além de conhecimentos em **
 - ⚙️ Infraestrutura de TI
 - 🔄 DevOps
 - 🗄️ Bancos de Dados
-- 🔌 APIs REST
+- 🔌 APIs REST, BAAS, SAAS, MAPS
 - 🖥️ Desenvolvimento Back-end
 - 📱 Desenvolvimento Mobile
 
