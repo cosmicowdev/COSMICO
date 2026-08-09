@@ -17,7 +17,7 @@ Tenho foco em **Back-end, APIs e Bancos de Dados**, além de conhecimentos em **
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### ☆ Frameworks & APIs
+### ☆ Frameworks 
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
@@ -51,6 +51,33 @@ Tenho foco em **Back-end, APIs e Bancos de Dados**, além de conhecimentos em **
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 </p>
 
+## ☆ APIs
+
+<p align="left">
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API"/>
+  <img src="https://img.shields.io/badge/GraphQL_API-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL API"/>
+  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI"/>
+  <img src="https://img.shields.io/badge/Postman_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman API"/>
+</p>
+
+### ☆ APIs de Localização
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Google_Maps_API-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Google Maps API"/>
+  <img src="https://img.shields.io/badge/OpenStreetMap_API-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white" alt="OpenStreetMap API"/>
+  <img src="https://img.shields.io/badge/Geocoding_API-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Geocoding API"/>
+  <img src="https://img.shields.io/badge/CEP_API-00A86B?style=for-the-badge&logoColor=white" alt="CEP API"/>
+</p>
+
+### ☆ APIs Bancárias
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Pix_API-32BCAD?style=for-the-badge&logoColor=white" alt="Pix API"/>
+  <img src="https://img.shields.io/badge/API_Bancária-0066CC?style=for-the-badge&logoColor=white" alt="API Bancária"/>
+  <img src="https://img.shields.io/badge/Open_Finance_API-0066CC?style=for-the-badge&logoColor=white" alt="Open Finance API"/>
+  <img src="https://img.shields.io/badge/Stripe_API-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe API"/>
+  <img src="https://img.shields.io/badge/Mercado_Pago_API-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white" alt="Mercado Pago API"/>
+</p>
 
 ## ☆ Áreas de Conhecimento
 
