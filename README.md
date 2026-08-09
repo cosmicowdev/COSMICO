@@ -22,6 +22,13 @@ Tenho foco em **Back-end, APIs e Bancos de Dados**, além de conhecimentos em **
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge)
+https://img.shields.io/badge/Google_Maps_API-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white
+<p align="left">
+  <img src="https://img.shields.io/badge/Pix-32BCAD?style=for-the-badge&logo=pix&logoColor=white" alt="Pix"/>
+  <img src="https://img.shields.io/badge/Open_Finance-0066CC?style=for-the-badge&logoColor=white" alt="Open Finance"/>
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe"/>
+  <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white" alt="Mercado Pago"/>
+</p>
 
 ### ☆ Bancos de Dados
 
