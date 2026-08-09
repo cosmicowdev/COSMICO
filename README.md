@@ -80,9 +80,8 @@ Aplicativo Android para gerenciamento de acervo e empréstimos, com persistênci
 
 ## 👾 Contato
 
-☆ **E-mail:** victorcampos257802@gmail.com
 
-☆ **LinkedIn:** [Victor Campos](SEU_LINKEDIN)
+☆ **LinkedIn:** [Victor Campos](https://www.linkedin.com/in/cosmicovictordev)
 
 ☆ **GitHub:** [@cosmicowdev](https://github.com/cosmicowdev)
 
